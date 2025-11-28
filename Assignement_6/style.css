@@ -1,0 +1,262 @@
+.div_box_1 {
+    height: 45vh;
+    width: 80%;
+    margin: 50px 0 0 105px;
+    border: 1px solid black;
+}
+
+/* section 1 */
+.sec_1 {
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+
+}
+
+/* section 1 > box 1*/
+.sec_1-box_1 {
+    height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* section 1 > box 2*/
+.sec_1-box_2 {
+    height: 100px;
+    width: 100px;
+    margin: 0 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-top: none;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* section 1 ends */
+/* section 2 */
+.sec_2 {
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+}
+
+/* section 2 > box 1*/
+.sec_2-box_1 {
+    height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-top: none;
+    border-bottom-left-radius: 15px;
+
+}
+
+/* section 2 > box 2*/
+.sec_2-box_2 {
+    height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-top: none;
+    border-bottom: none;
+    
+}
+
+/* section 2 ends */
+/* section 3 */
+.sec_3 {
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+    
+}
+
+/* section 2 > box 1*/
+.sec_3-box_1 {
+    height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-right: none;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    
+}
+
+/* section 2 > box 2*/
+.sec_3-box_2 {
+    height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-top: none;
+    border-top-right-radius:15px ;
+    border-bottom-right-radius: 15px;
+}
+
+/* section 3 ends */
+/* section 4 */
+.sec_4 {
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+}
+
+/* section 4 > box 1*/
+.sec_4-box_1 {
+    height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-right: none;
+    border-top-left-radius: 15px;
+    border-bottom: none;
+    
+}
+
+/* section 4 > box 2*/
+.sec_4-box_2 {
+    height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+    border-top-right-radius:15px;
+    border-bottom-left-radius:15px;
+    border-bottom-right-radius:15px;
+
+}
+
+/* section 4 ends */
+                      /* first div box ends */
+                      /* second div box */
+
+.div_box_2 {
+    height: 45vh;
+    width: 80%;
+    margin: 0px 0 0 105px;
+    border: 1px solid black;
+}
+                           /* section 5 */
+.sec_5{
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+}
+                            /* section 5 > box 1 */
+.sec_5-box_1{
+      height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-top-right-radius: 15px;
+}
+                       /* section 5 > box 2 */
+.sec_5-box_2{
+  height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+    border-left: none;
+    border-bottom: none;
+}
+                         /* section 6 */
+.sec_6{
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+}
+ /* section 6 > box 1*/
+.sec_6-box_1{
+     height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-top-left-radius: 15px;
+    border-top-right-radius:15px ;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+  /* section 6 > box 2*/
+  .sec_6-box_2{
+     height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+     border-top-left-radius: 15px;
+    border-top-right-radius:15px ;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+  }
+                           /* section 7 */
+.sec_7{
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+}
+             /* section 7 > box 1 */
+.sec_7-box_1{
+     height: 100px;
+    width: 100px;
+    margin: 20px 0 0 55px;
+    border: 1px solid black;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+              /* section 7 box 2 */
+.sec_7-box_2{
+     height: 100px;
+    width: 100px;
+    margin: 0px 0 0 55px;
+    border: 1px solid black;
+    border-bottom: none;
+    border-top: none;
+    border-left: none;
+}
+                    /* section 8 */
+.sec_8{
+    display: inline-block;
+    border: 1px solid black;
+    height: 100%;
+    width: 22%;
+    margin-left: 16px;
+
+}
+                   /* section 8 > box 1*/
+.sec_8-box_1{
+     height: 100px;
+     /* margin-top: 100px; */
+    width: 70px;
+    border: 1px solid black; 
+    /* background-color: aquamarine; */
+}
+.sec_8-box_2{
+     height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    /* background-color: antiquewhite; */
+}
+
+                      /* second div box ends */

@@ -1,0 +1,22 @@
+/* 1) there are 5 properties in box shadow */
+/* first is of x axis */
+/* second is of y axis */
+/* third is of blur effect */
+/* fourth is of spread */
+/* fifth is of color */
+
+/* 2) we can also give multiple times shadow box to a single box */
+.Box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    margin: 50px;
+    border-radius: 50px;
+    box-shadow:  5px 5px 5px 10px rgb(132, 237, 255),
+                 10px 10px 10px 10px rgb(240, 232, 80) ,
+                 15px 15px 10px 10px rgb(190, 154, 251) ,
+                 20px 20px 10px 10px rgb(112, 247, 191),
+                 25px 25px 10px 10px rgb(253, 148, 182) 
+      /* box-shadow: 5px 5px blue, 10px 10px red, 15px 15px green; */
+
+}

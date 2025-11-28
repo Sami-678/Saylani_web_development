@@ -1,0 +1,51 @@
+table{
+    border: 1px solid black;
+    margin: 100px;
+}
+td{
+    border: 1px solid rgb(3, 3, 3);
+    /* background-color: aqua; */
+    margin-left: 5px ;
+    height: 50px;
+    padding: 0 10px 0px 10px;
+}
+#r1-color{
+    background-color: #2A7B9B;
+    width: 50px;
+}
+#r2-color{
+    background-color: #2A7B8B;
+    width: 50px;
+}
+#r3-color{
+    background-color:#2A7B7B ;
+    width: 50px;
+}
+#r4-color{
+    background-color: #2A7B6B;
+    width: 50px;
+}
+#r5-color{
+    background-color:#2A7B5B ;
+    width: 50px;
+}
+#r6-color{
+    background-color:#2A7B4B ;
+    width: 50px;
+}
+#r7-color{
+    background-color:#2A7B3B ;
+    width: 50px;
+}
+#r8-color{
+    background-color:#2A7B2B ;
+    width: 50px;
+}
+#r9-color{
+    background-color:#2A7B1B ;
+    width: 50px;
+}
+#r10-color{
+    background-color:#2A7B0B ;
+    width: 50px;
+}
